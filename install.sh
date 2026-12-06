@@ -190,6 +190,8 @@ link_all() {
   link fish/conf.d/theme.fish "$CONFIG/fish/conf.d/theme.fish"
   link fish/conf.d/compat.fish "$CONFIG/fish/conf.d/compat.fish"
   link fish/conf.d/path.fish  "$CONFIG/fish/conf.d/path.fish"
+  link fish/completions/goenv.fish         "$CONFIG/fish/completions/goenv.fish"
+  link fish/completions/golangci-lint.fish "$CONFIG/fish/completions/golangci-lint.fish"
 
   if [[ ! -f $CONFIG/fish/local.fish ]]; then
     cp "$DOTFILES/fish/local.fish.example" "$CONFIG/fish/local.fish"
